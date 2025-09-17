@@ -1,0 +1,49 @@
+# Ignore build directories
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+/Makefile
+/cmake_install.cmake
+
+
+
+
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+
+# Visual Studio specific
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.db
+*.opendb
+
+# Executables and binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+*.o
+*.obj
+*.pdb
+
+# Logs and temp files
+*.log
+*.tmp
+*.cache
+*.swp
+*.user
+*.idb
+*.tlog
+
+# Other IDE files
+.vscode/
+.idea/
+*.VC.db
